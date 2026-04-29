@@ -1,1 +1,1 @@
-# Day-1---ai--journey
+#Day1 AI for pharma journey 
